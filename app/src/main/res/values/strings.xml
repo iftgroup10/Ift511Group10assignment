@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Polar Scoop Driver Assistant</string>
+    <string name="login">Login</string>
+    <string name="driver_id">Driver ID</string>
+    <string name="password">Password</string>
+    <string name="deliveries">Today\'s Deliveries</string>
+    <string name="order_details">Order Details</string>
+    <string name="mark_as_delivered">Mark as Delivered</string>
+    <string name="mark_as_failed">Mark as Failed</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_delivered">Delivered</string>
+    <string name="status_failed">Failed</string>
+</resources>
